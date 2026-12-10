@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="iosdialog_background">#FFFFFF</color>
+    <color name="iosdialog_divider">#CDCED2</color>
+    <color name="iosdialog_title">#000000</color>
+    <color name="iosdialog_subtitle">#757575</color>
+    <color name="iosdialog_button">#000000</color>
+    <color name="iosdialog_destructive">#FC0007</color>
+    <color name="iosdialog_input_background">#FFFFFF</color>
+</resources>

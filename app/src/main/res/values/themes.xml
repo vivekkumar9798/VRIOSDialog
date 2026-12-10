@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.VRIOSDialog" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.VRIOSDialog" parent="Base.Theme.VRIOSDialog" />
+
+    <style name="ThemeOverlay.VRIOSDialog.IOSDialog.Brand" parent="">
+        <item name="iosDialogButtonColor">@color/brand_purple</item>
+        <item name="iosDialogTitleColor">@color/brand_purple</item>
+        <item name="iosDialogCornerRadius">24dp</item>
+    </style>
+</resources>

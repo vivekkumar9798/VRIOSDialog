@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="iosdialog_corner_radius">15dp</dimen>
+    <dimen name="iosdialog_divider">0.2dp</dimen>
+    <dimen name="iosdialog_button_height">48dp</dimen>
+    <dimen name="iosdialog_title_text_size">16sp</dimen>
+    <dimen name="iosdialog_subtitle_text_size">14sp</dimen>
+    <dimen name="iosdialog_button_text_size">16sp</dimen>
+    <dimen name="iosdialog_input_text_size">15sp</dimen>
+    <dimen name="iosdialog_content_padding">12dp</dimen>
+    <dimen name="iosdialog_sheet_margin">8dp</dimen>
+    <dimen name="iosdialog_sheet_max_width">400dp</dimen>
+    <dimen name="iosdialog_input_corner_radius">7dp</dimen>
+    <dimen name="iosdialog_input_border">1dp</dimen>
+    <dimen name="iosdialog_input_height">38dp</dimen>
+    <dimen name="iosdialog_input_padding">10dp</dimen>
+    <dimen name="iosdialog_blur_radius">20dp</dimen>
+    <dimen name="iosdialog_title_top_padding">10dp</dimen>
+    <dimen name="iosdialog_title_subtitle_spacing">20dp</dimen>
+    <dimen name="iosdialog_subtitle_bottom_padding">20dp</dimen>
+    <dimen name="iosdialog_subtitle_line_spacing">3dp</dimen>
+    <dimen name="iosdialog_button_horizontal_padding">12dp</dimen>
+    <dimen name="iosdialog_input_top_spacing">4dp</dimen>
+    <dimen name="iosdialog_input_bottom_spacing">16dp</dimen>
+    <dimen name="iosdialog_sheet_header_vertical_padding">14dp</dimen>
+    <dimen name="iosdialog_sheet_title_subtitle_spacing">4dp</dimen>
+    <dimen name="iosdialog_sheet_cancel_spacing">8dp</dimen>
+</resources>

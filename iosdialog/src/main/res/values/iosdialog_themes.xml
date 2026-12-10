@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ThemeOverlay.IOSDialog" parent="">
+        <item name="iosDialogBackgroundColor">@color/iosdialog_background</item>
+        <item name="iosDialogTitleColor">@color/iosdialog_title</item>
+        <item name="iosDialogSubtitleColor">@color/iosdialog_subtitle</item>
+        <item name="iosDialogButtonColor">@color/iosdialog_button</item>
+        <item name="iosDialogDestructiveColor">@color/iosdialog_destructive</item>
+        <item name="iosDialogDividerColor">@color/iosdialog_divider</item>
+        <item name="iosDialogInputBackgroundColor">@color/iosdialog_input_background</item>
+        <item name="iosDialogInputTextColor">@color/iosdialog_title</item>
+        <item name="iosDialogInputHintColor">@color/iosdialog_subtitle</item>
+        <item name="iosDialogCornerRadius">@dimen/iosdialog_corner_radius</item>
+        <item name="iosDialogInputCornerRadius">@dimen/iosdialog_input_corner_radius</item>
+        <item name="iosDialogTitleTextSize">@dimen/iosdialog_title_text_size</item>
+        <item name="iosDialogSubtitleTextSize">@dimen/iosdialog_subtitle_text_size</item>
+        <item name="iosDialogButtonTextSize">@dimen/iosdialog_button_text_size</item>
+        <item name="iosDialogInputTextSize">@dimen/iosdialog_input_text_size</item>
+        <item name="iosDialogButtonHeight">@dimen/iosdialog_button_height</item>
+        <item name="iosDialogInputHeight">@dimen/iosdialog_input_height</item>
+        <item name="iosDialogContentPadding">@dimen/iosdialog_content_padding</item>
+        <item name="iosDialogSheetMaxWidth">@dimen/iosdialog_sheet_max_width</item>
+        <item name="iosDialogSheetMargin">@dimen/iosdialog_sheet_margin</item>
+        <item name="iosDialogTitleTopPadding">@dimen/iosdialog_title_top_padding</item>
+        <item name="iosDialogTitleSubtitleSpacing">@dimen/iosdialog_title_subtitle_spacing</item>
+        <item name="iosDialogSubtitleBottomPadding">@dimen/iosdialog_subtitle_bottom_padding</item>
+        <item name="iosDialogSubtitleLineSpacing">@dimen/iosdialog_subtitle_line_spacing</item>
+        <item name="iosDialogButtonHorizontalPadding">@dimen/iosdialog_button_horizontal_padding</item>
+        <item name="iosDialogDividerThickness">@dimen/iosdialog_divider</item>
+        <item name="iosDialogInputHorizontalPadding">@dimen/iosdialog_input_padding</item>
+        <item name="iosDialogInputTopSpacing">@dimen/iosdialog_input_top_spacing</item>
+        <item name="iosDialogInputBottomSpacing">@dimen/iosdialog_input_bottom_spacing</item>
+        <item name="iosDialogInputBorderWidth">@dimen/iosdialog_input_border</item>
+        <item name="iosDialogSheetHeaderVerticalPadding">@dimen/iosdialog_sheet_header_vertical_padding</item>
+        <item name="iosDialogSheetTitleSubtitleSpacing">@dimen/iosdialog_sheet_title_subtitle_spacing</item>
+        <item name="iosDialogSheetCancelSpacing">@dimen/iosdialog_sheet_cancel_spacing</item>
+        <item name="iosDialogBlurRadius">@dimen/iosdialog_blur_radius</item>
+        <item name="iosDialogBlurDimAmount">0.25</item>
+    </style>
+
+    <style name="IOSDialogTheme" parent="Theme.AppCompat.DayNight.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.4</item>
+    </style>
+
+    <style name="IOSAlertAnimation">
+        <item name="android:windowEnterAnimation">@anim/iosdialog_alert_enter</item>
+        <item name="android:windowExitAnimation">@anim/iosdialog_alert_exit</item>
+    </style>
+
+    <style name="IOSDialogFadeAnimation">
+        <item name="android:windowEnterAnimation">@anim/iosdialog_fade_enter</item>
+        <item name="android:windowExitAnimation">@anim/iosdialog_alert_exit</item>
+    </style>
+
+    <style name="IOSDialogNoAnimation">
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+
+    <style name="IOSActionSheetAnimation">
+        <item name="android:windowEnterAnimation">@anim/iosdialog_sheet_enter</item>
+        <item name="android:windowExitAnimation">@anim/iosdialog_sheet_exit</item>
+    </style>
+
+    <style name="IOSActionSheetTheme" parent="IOSDialogTheme">
+        <item name="android:windowAnimationStyle">@style/IOSActionSheetAnimation</item>
+    </style>
+</resources>

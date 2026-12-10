@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="iosDialogTheme" format="reference" />
+
+    <attr name="iosDialogBackgroundColor" format="color" />
+    <attr name="iosDialogTitleColor" format="color" />
+    <attr name="iosDialogSubtitleColor" format="color" />
+    <attr name="iosDialogButtonColor" format="color" />
+    <attr name="iosDialogDestructiveColor" format="color" />
+    <attr name="iosDialogDividerColor" format="color" />
+    <attr name="iosDialogInputBackgroundColor" format="color" />
+    <attr name="iosDialogInputTextColor" format="color" />
+    <attr name="iosDialogInputHintColor" format="color" />
+
+    <attr name="iosDialogCornerRadius" format="dimension" />
+    <attr name="iosDialogInputCornerRadius" format="dimension" />
+    <attr name="iosDialogTitleTextSize" format="dimension" />
+    <attr name="iosDialogSubtitleTextSize" format="dimension" />
+    <attr name="iosDialogButtonTextSize" format="dimension" />
+    <attr name="iosDialogInputTextSize" format="dimension" />
+    <attr name="iosDialogButtonHeight" format="dimension" />
+    <attr name="iosDialogInputHeight" format="dimension" />
+    <attr name="iosDialogContentPadding" format="dimension" />
+    <attr name="iosDialogWidth" format="dimension" />
+    <attr name="iosDialogSheetMaxWidth" format="dimension" />
+    <attr name="iosDialogSheetMargin" format="dimension" />
+
+    <attr name="iosDialogTitleTopPadding" format="dimension" />
+    <attr name="iosDialogTitleSubtitleSpacing" format="dimension" />
+    <attr name="iosDialogSubtitleBottomPadding" format="dimension" />
+    <attr name="iosDialogSubtitleLineSpacing" format="dimension" />
+    <attr name="iosDialogButtonHorizontalPadding" format="dimension" />
+    <attr name="iosDialogDividerThickness" format="dimension" />
+    <attr name="iosDialogInputHorizontalPadding" format="dimension" />
+    <attr name="iosDialogInputTopSpacing" format="dimension" />
+    <attr name="iosDialogInputBottomSpacing" format="dimension" />
+    <attr name="iosDialogInputBorderWidth" format="dimension" />
+    <attr name="iosDialogSheetHeaderVerticalPadding" format="dimension" />
+    <attr name="iosDialogSheetTitleSubtitleSpacing" format="dimension" />
+    <attr name="iosDialogSheetCancelSpacing" format="dimension" />
+
+    <attr name="iosDialogDimAmount" format="float" />
+    <attr name="iosDialogBlurRadius" format="dimension" />
+    <attr name="iosDialogBlurDimAmount" format="float" />
+</resources>

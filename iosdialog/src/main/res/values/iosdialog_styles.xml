@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="IOSDialogTitle">
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:textColor">?attr/iosDialogTitleColor</item>
+        <item name="android:textSize">?attr/iosDialogTitleTextSize</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="IOSDialogSubtitle">
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:textColor">?attr/iosDialogSubtitleColor</item>
+        <item name="android:textSize">?attr/iosDialogSubtitleTextSize</item>
+    </style>
+
+    <style name="IOSDialogButton">
+        <item name="android:minHeight">?attr/iosDialogButtonHeight</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textColor">?attr/iosDialogButtonColor</item>
+        <item name="android:textSize">?attr/iosDialogButtonTextSize</item>
+        <item name="android:foreground">?android:attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+</resources>
