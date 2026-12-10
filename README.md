@@ -130,7 +130,7 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation("com.github.vivekkumar9798:VRIOSDialog:1.0.0")
+    implementation("com.github.vivekkumar9798:VRIOSDialog:1.0.1")
 }
 ```
 

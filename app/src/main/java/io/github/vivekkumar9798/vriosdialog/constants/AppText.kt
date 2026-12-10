@@ -4,7 +4,7 @@ object AppText {
 
     object Home {
         const val TITLE = "VRIOSDialog"
-        const val VERSION = "v1.0.0"
+        const val VERSION = "v1.0.1"
         const val TAGLINE = "iOS style dialogs for Android. Tap any row to try it."
         const val FOOTER = "Open source on GitHub\ngithub.com/vivekkumar9798/VRIOSDialog"
     }

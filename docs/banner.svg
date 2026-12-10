@@ -44,7 +44,7 @@
       <text x="415" y="318" text-anchor="middle">Full styling</text>
     </g>
 
-    <text x="82" y="380" fill="#C4B5FD" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">implementation("com.github.vivekkumar9798:VRIOSDialog:1.0.0")</text>
+    <text x="82" y="380" fill="#C4B5FD" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">implementation("com.github.vivekkumar9798:VRIOSDialog:1.0.1")</text>
 
     <g filter="url(#shadow)">
       <rect x="800" y="92" width="360" height="200" rx="22" fill="#FFFFFF" fill-opacity="0.96"/>
