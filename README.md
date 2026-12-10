@@ -29,17 +29,17 @@ Pop-in animation · real background blur · dark mode · text fields · 3+ butto
 <table>
   <tr>
     <td align="center" rowspan="2" width="34%">
-      <img src="docs/gifs/home.gif" width="250"/><br/>
+      <img src="docs/demo/home.gif" width="250"/><br/>
       <sub><b>Sample app</b></sub>
     </td>
-    <td align="center"><img src="docs/gifs/alert.gif" width="180"/><br/><sub><b>Alert</b></sub></td>
-    <td align="center"><img src="docs/gifs/action_sheet.gif" width="180"/><br/><sub><b>Action sheet</b></sub></td>
-    <td align="center"><img src="docs/gifs/multi_buttons.gif" width="180"/><br/><sub><b>3+ buttons</b></sub></td>
+    <td align="center"><img src="docs/demo/alert.gif" width="180"/><br/><sub><b>Alert</b></sub></td>
+    <td align="center"><img src="docs/demo/action_sheet.gif" width="180"/><br/><sub><b>Action sheet</b></sub></td>
+    <td align="center"><img src="docs/demo/multi_buttons.gif" width="180"/><br/><sub><b>3+ buttons</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/gifs/text_input.gif" width="180"/><br/><sub><b>Text input</b></sub></td>
-    <td align="center"><img src="docs/gifs/dark_mode.gif" width="180"/><br/><sub><b>Dark mode</b></sub></td>
-    <td align="center"><img src="docs/gifs/custom_style.gif" width="180"/><br/><sub><b>Custom style</b></sub></td>
+    <td align="center"><img src="docs/demo/text_input.gif" width="180"/><br/><sub><b>Text input</b></sub></td>
+    <td align="center"><img src="docs/demo/dark_mode.gif" width="180"/><br/><sub><b>Dark mode</b></sub></td>
+    <td align="center"><img src="docs/demo/custom_style.gif" width="180"/><br/><sub><b>Custom style</b></sub></td>
   </tr>
 </table>
 
@@ -197,7 +197,7 @@ iOSDialogBuilder(this)
 Order from top: positive, extra buttons in the order you add them, then Cancel.
 
 </td>
-<td align="center" valign="top"><img src="docs/gifs/multi_buttons.gif" width="230"/></td>
+<td align="center" valign="top"><img src="docs/demo/multi_buttons.gif" width="230"/></td>
 </tr>
 
 <tr>
@@ -234,7 +234,7 @@ The keyboard opens by itself, and **Done** taps the main button. Add as many fie
 Then read them with `getInputText(0)` and `getInputText(1)`.
 
 </td>
-<td align="center" valign="top"><img src="docs/gifs/text_input.gif" width="230"/></td>
+<td align="center" valign="top"><img src="docs/demo/text_input.gif" width="230"/></td>
 </tr>
 
 <tr>
@@ -256,7 +256,7 @@ IOSActionSheet.Builder(this)
 Tapping an action closes the sheet. It is cancelable by default.
 
 </td>
-<td align="center" valign="top"><img src="docs/gifs/action_sheet.gif" width="230"/></td>
+<td align="center" valign="top"><img src="docs/demo/action_sheet.gif" width="230"/></td>
 </tr>
 
 <tr>
@@ -269,7 +269,7 @@ Nothing to do. Both dialogs follow the app's light or dark mode automatically.
 To change the dark colors, override the `iosdialog_*` colors in `values-night/colors.xml`, or point a theme at your own colors (see [Theming in XML](#theming-in-xml)).
 
 </td>
-<td align="center" valign="top"><img src="docs/gifs/dark_mode.gif" width="230"/></td>
+<td align="center" valign="top"><img src="docs/demo/dark_mode.gif" width="230"/></td>
 </tr>
 </table>
 
@@ -296,7 +296,7 @@ Works on both `iOSDialogBuilder` and `IOSActionSheet.Builder`:
 Built in animations: `IOS_ALERT`, `FADE`, `SLIDE_UP`, `NONE`.
 
 </td>
-<td align="center" valign="top"><img src="docs/gifs/custom_style.gif" width="230"/></td>
+<td align="center" valign="top"><img src="docs/demo/custom_style.gif" width="230"/></td>
 </tr>
 </table>
 
