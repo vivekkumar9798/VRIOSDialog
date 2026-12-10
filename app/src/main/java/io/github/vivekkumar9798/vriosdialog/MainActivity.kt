@@ -3,7 +3,6 @@ package io.github.vivekkumar9798.vriosdialog
 import android.content.res.Configuration
 import android.os.Bundle
 import android.text.InputType
-import android.widget.Button
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -16,32 +15,72 @@ import io.github.vivekkumar9798.iosdialog.alert.iOSDialogBuilder
 import io.github.vivekkumar9798.iosdialog.effects.DialogAnimation
 import io.github.vivekkumar9798.iosdialog.style.IOSDialogStyle
 import io.github.vivekkumar9798.vriosdialog.constants.AppText
+import io.github.vivekkumar9798.vriosdialog.databinding.ActivityMainBinding
+import io.github.vivekkumar9798.vriosdialog.home.HomeRenderer
+import io.github.vivekkumar9798.vriosdialog.home.HomeRow
+import io.github.vivekkumar9798.vriosdialog.home.HomeSection
 
 class MainActivity : AppCompatActivity() {
+    private lateinit var binding: ActivityMainBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContentView(R.layout.activity_main)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+        binding = ActivityMainBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        ViewCompat.setOnApplyWindowInsetsListener(binding.main) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
 
-        button(R.id.showDialogButton, AppText.Buttons.SHOW_DIALOG) { showDeleteDialog() }
-        button(R.id.showActionSheetButton, AppText.Buttons.SHOW_ACTION_SHEET) { showPhotoSheet() }
-        button(R.id.showThemedDialogButton, AppText.Buttons.SHOW_THEMED_DIALOG) { showThemedDialog() }
-        button(R.id.showMultiButtonDialogButton, AppText.Buttons.SHOW_MULTI_BUTTON_DIALOG) { showMultiButtonDialog() }
-        button(R.id.showTextInputDialogButton, AppText.Buttons.SHOW_TEXT_INPUT_DIALOG) { showTextInputDialog() }
-        button(R.id.showRenameDialogButton, AppText.Buttons.SHOW_RENAME_DIALOG) { showRenameDialog() }
-        button(R.id.showLongLabelsDialogButton, AppText.Buttons.SHOW_LONG_LABELS_DIALOG) { showLongLabelsDialog() }
-        button(R.id.showCustomEffectsDialogButton, AppText.Buttons.SHOW_CUSTOM_EFFECTS_DIALOG) { showCustomEffectsDialog() }
-        button(R.id.toggleDarkModeButton, AppText.Buttons.TOGGLE_DARK_MODE) { toggleDarkMode() }
+        binding.appTitle.text = AppText.Home.TITLE
+        binding.versionBadge.text = AppText.Home.VERSION
+        binding.appTagline.text = AppText.Home.TAGLINE
+        binding.footer.text = AppText.Home.FOOTER
+        HomeRenderer(binding.sections).render(homeSections())
     }
+
+    private fun homeSections(): List<HomeSection> = listOf(
+        HomeSection(
+            AppText.Sections.ALERTS,
+            listOf(
+                HomeRow.Action(AppText.Rows.BASIC_ALERT, AppText.Rows.BASIC_ALERT_INFO, R.drawable.ic_home_delete, R.color.tile_red) { showDeleteDialog() },
+                HomeRow.Action(AppText.Rows.MULTI_BUTTONS, AppText.Rows.MULTI_BUTTONS_INFO, R.drawable.ic_home_stack, R.color.tile_orange) { showMultiButtonDialog() },
+                HomeRow.Action(AppText.Rows.LONG_LABELS, AppText.Rows.LONG_LABELS_INFO, R.drawable.ic_home_text, R.color.tile_teal) { showLongLabelsDialog() },
+            ),
+        ),
+        HomeSection(
+            AppText.Sections.TEXT_INPUT,
+            listOf(
+                HomeRow.Action(AppText.Rows.SIGN_IN, AppText.Rows.SIGN_IN_INFO, R.drawable.ic_home_person, R.color.tile_blue) { showTextInputDialog() },
+                HomeRow.Action(AppText.Rows.RENAME, AppText.Rows.RENAME_INFO, R.drawable.ic_home_edit, R.color.tile_green) { showRenameDialog() },
+            ),
+        ),
+        HomeSection(
+            AppText.Sections.ACTION_SHEET,
+            listOf(
+                HomeRow.Action(AppText.Rows.ACTION_SHEET, AppText.Rows.ACTION_SHEET_INFO, R.drawable.ic_home_list, R.color.tile_indigo) { showPhotoSheet() },
+            ),
+        ),
+        HomeSection(
+            AppText.Sections.CUSTOMIZATION,
+            listOf(
+                HomeRow.Action(AppText.Rows.CUSTOM_THEME, AppText.Rows.CUSTOM_THEME_INFO, R.drawable.ic_home_palette, R.color.tile_purple) { showThemedDialog() },
+                HomeRow.Action(AppText.Rows.CUSTOM_STYLE, AppText.Rows.CUSTOM_STYLE_INFO, R.drawable.ic_home_sparkle, R.color.tile_pink) { showCustomEffectsDialog() },
+            ),
+        ),
+        HomeSection(
+            AppText.Sections.APPEARANCE,
+            listOf(
+                HomeRow.Toggle(AppText.Rows.DARK_MODE, AppText.Rows.DARK_MODE_INFO, R.drawable.ic_home_moon, R.color.tile_gray, isDarkMode()) { setDarkMode(it) },
+            ),
+        ),
+    )
 
     private fun showDeleteDialog() {
         iOSDialogBuilder(this)
-            .setTitle(getString(R.string.app_name))
+            .setTitle(AppText.DeletePhoto.TITLE)
             .setSubtitle(AppText.DeletePhoto.SUBTITLE)
             .setBoldPositiveLabel(true)
             .setCancelable(false)
@@ -184,19 +223,14 @@ class MainActivity : AppCompatActivity() {
             .show()
     }
 
-    private fun toggleDarkMode() {
-        val isDark = (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
-            Configuration.UI_MODE_NIGHT_YES
-        AppCompatDelegate.setDefaultNightMode(
-            if (isDark) AppCompatDelegate.MODE_NIGHT_NO else AppCompatDelegate.MODE_NIGHT_YES,
-        )
-    }
+    private fun isDarkMode(): Boolean =
+        (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
 
-    private fun button(id: Int, label: String, onClick: () -> Unit) {
-        findViewById<Button>(id).apply {
-            text = label
-            setOnClickListener { onClick() }
-        }
+    private fun setDarkMode(enabled: Boolean) {
+        if (enabled == isDarkMode()) return
+        AppCompatDelegate.setDefaultNightMode(
+            if (enabled) AppCompatDelegate.MODE_NIGHT_YES else AppCompatDelegate.MODE_NIGHT_NO,
+        )
     }
 
     private fun toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()

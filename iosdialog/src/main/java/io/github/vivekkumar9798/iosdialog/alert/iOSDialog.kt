@@ -178,6 +178,7 @@ class iOSDialog(
         applyStyle()
     }
 
+    @JvmOverloads
     fun getInputText(index: Int = 0): String =
         textFields.getOrNull(index)?.text?.toString().orEmpty()
 

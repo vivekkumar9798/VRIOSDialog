@@ -1,4 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="brand_purple">#D0BCFF</color>
+
+    <color name="home_background">#000000</color>
+    <color name="home_card">#1C1C1E</color>
+    <color name="home_title">#FFFFFF</color>
+    <color name="home_secondary">#8D8D93</color>
+    <color name="home_section">#8D8D93</color>
+    <color name="home_separator">#38383A</color>
+    <color name="home_chevron">#5A5A5E</color>
+    <color name="home_badge_background">#2C2C2E</color>
+
+    <color name="tile_red">#FF453A</color>
+    <color name="tile_orange">#FF9F0A</color>
+    <color name="tile_teal">#40C8E0</color>
+    <color name="tile_blue">#0A84FF</color>
+    <color name="tile_green">#30D158</color>
+    <color name="tile_indigo">#5E5CE6</color>
+    <color name="tile_purple">#BF5AF2</color>
+    <color name="tile_pink">#FF375F</color>
+    <color name="tile_gray">#98989D</color>
 </resources>

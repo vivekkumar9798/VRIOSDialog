@@ -1,24 +1,49 @@
 package io.github.vivekkumar9798.vriosdialog.constants
 
 object AppText {
-    object Buttons {
-        const val SHOW_DIALOG = "Show iOS dialog"
-        const val SHOW_ACTION_SHEET = "Show action sheet"
-        const val SHOW_THEMED_DIALOG = "Show custom theme dialog"
-        const val SHOW_MULTI_BUTTON_DIALOG = "Show 3+ buttons dialog"
-        const val SHOW_TEXT_INPUT_DIALOG = "Show text input dialog"
-        const val SHOW_RENAME_DIALOG = "Show rename dialog"
-        const val SHOW_LONG_LABELS_DIALOG = "Show long labels dialog"
-        const val SHOW_CUSTOM_EFFECTS_DIALOG = "Show custom animation dialog"
-        const val TOGGLE_DARK_MODE = "Toggle dark mode"
+
+    object Home {
+        const val TITLE = "VRIOSDialog"
+        const val VERSION = "v1.0.0"
+        const val TAGLINE = "iOS style dialogs for Android. Tap any row to try it."
+        const val FOOTER = "Open source on GitHub\ngithub.com/vivekkumar9798/VRIOSDialog"
     }
 
+    object Sections {
+        const val ALERTS = "Alerts"
+        const val TEXT_INPUT = "Text input"
+        const val ACTION_SHEET = "Action sheet"
+        const val CUSTOMIZATION = "Customization"
+        const val APPEARANCE = "Appearance"
+    }
+
+    object Rows {
+        const val BASIC_ALERT = "Basic alert"
+        const val BASIC_ALERT_INFO = "Title, message and two buttons"
+        const val MULTI_BUTTONS = "3+ buttons"
+        const val MULTI_BUTTONS_INFO = "Stacked buttons with a destructive action"
+        const val LONG_LABELS = "Long labels"
+        const val LONG_LABELS_INFO = "Buttons stack when labels do not fit"
+        const val SIGN_IN = "Sign in"
+        const val SIGN_IN_INFO = "Username and password fields"
+        const val RENAME = "Rename"
+        const val RENAME_INFO = "Single field with starting text"
+        const val ACTION_SHEET = "Action sheet"
+        const val ACTION_SHEET_INFO = "Slides up with actions and Cancel"
+        const val CUSTOM_THEME = "Custom theme"
+        const val CUSTOM_THEME_INFO = "Brand colors through setTheme()"
+        const val CUSTOM_STYLE = "Custom style"
+        const val CUSTOM_STYLE_INFO = "Fade, gradient, blur and spacing"
+        const val DARK_MODE = "Dark mode"
+        const val DARK_MODE_INFO = "Switch the whole app to dark"
+    }
     object Common {
         const val CANCEL = "Cancel"
         const val OK = "OK"
     }
 
     object DeletePhoto {
+        const val TITLE = "Delete photo?"
         const val SUBTITLE =
             "This photo will be deleted from all your devices. This cannot be undone."
         const val CONFIRM = "Delete"

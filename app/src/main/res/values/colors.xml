@@ -3,4 +3,23 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="brand_purple">#6750A4</color>
+
+    <color name="home_background">#F2F2F7</color>
+    <color name="home_card">#FFFFFF</color>
+    <color name="home_title">#000000</color>
+    <color name="home_secondary">#8A8A8E</color>
+    <color name="home_section">#6D6D72</color>
+    <color name="home_separator">#D1D1D6</color>
+    <color name="home_chevron">#C4C4C7</color>
+    <color name="home_badge_background">#E5E5EA</color>
+
+    <color name="tile_red">#FF3B30</color>
+    <color name="tile_orange">#FF9500</color>
+    <color name="tile_teal">#30B0C7</color>
+    <color name="tile_blue">#007AFF</color>
+    <color name="tile_green">#34C759</color>
+    <color name="tile_indigo">#5856D6</color>
+    <color name="tile_purple">#AF52DE</color>
+    <color name="tile_pink">#FF2D55</color>
+    <color name="tile_gray">#8E8E93</color>
 </resources>
